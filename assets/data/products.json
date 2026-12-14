@@ -1,0 +1,82 @@
+[
+  {
+    "id": "headphones",
+    "name": "Studio One Kulaklık",
+    "category": "Teknoloji",
+    "price": 1890,
+    "stock": 12,
+    "description": "Günlük dinleme ve çalışma için hafif kablosuz kulaklık.",
+    "specs": "Kablosuz bağlantı • Yumuşak kulak pedleri • 30 saat örnek pil süresi",
+    "image": "assets/images/headphones.png"
+  },
+  {
+    "id": "lamp",
+    "name": "Arc Masa Lambası",
+    "category": "Ev & Yaşam",
+    "price": 890,
+    "stock": 8,
+    "description": "Çalışma masalarında sade ve sıcak bir aydınlatma sunan lamba.",
+    "specs": "Ayarlanabilir başlık • Metal gövde • Sıcak ışık",
+    "image": "assets/images/lamp.png"
+  },
+  {
+    "id": "keyboard",
+    "name": "Type 75 Klavye",
+    "category": "Teknoloji",
+    "price": 2190,
+    "stock": 6,
+    "description": "Kompakt düzenli, sade tasarımlı mekanik klavye.",
+    "specs": "75% düzen • USB-C bağlantı • Mekanik tuşlar",
+    "image": "assets/images/keyboard.png"
+  },
+  {
+    "id": "bottle",
+    "name": "Terra Termos",
+    "category": "Ev & Yaşam",
+    "price": 590,
+    "stock": 16,
+    "description": "Günlük kullanım için çift katmanlı paslanmaz çelik termos.",
+    "specs": "500 ml • Çift katmanlı gövde • Sızdırmaz kapak",
+    "image": "assets/images/bottle.png"
+  },
+  {
+    "id": "bag",
+    "name": "Daypack Çanta",
+    "category": "Aksesuar",
+    "price": 1190,
+    "stock": 9,
+    "description": "Okul ve günlük yolculuklar için sade bir sırt çantası.",
+    "specs": "15 inç dizüstü bölmesi • Ayarlanabilir askılar",
+    "image": "assets/images/bag.png"
+  },
+  {
+    "id": "book",
+    "name": "Python Başlangıç Rehberi",
+    "category": "Kitap",
+    "price": 380,
+    "stock": 20,
+    "description": "Programlama mantığını örnekler üzerinden anlatan eğitim amaçlı kitap.",
+    "specs": "Türkçe • Başlangıç seviyesi • Kurgusal katalog ürünü",
+    "image": "assets/images/book.png"
+  },
+  {
+    "id": "speaker",
+    "name": "Pulse Mini Hoparlör",
+    "category": "Teknoloji",
+    "price": 1290,
+    "stock": 5,
+    "description": "Küçük alanlar için taşınabilir kablosuz hoparlör.",
+    "specs": "Bluetooth • Kompakt gövde • USB-C şarj",
+    "image": "assets/images/speaker.png"
+  },
+  {
+    "id": "watch",
+    "name": "Tempo Saat",
+    "category": "Aksesuar",
+    "price": 1590,
+    "stock": 0,
+    "description": "Sade kadranlı günlük kullanım saati.",
+    "specs": "Silikon kayış • Analog kadran • Kurgusal katalog ürünü",
+    "image": "assets/images/watch.png"
+  }
+]
